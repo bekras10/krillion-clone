@@ -1,0 +1,972 @@
+{
+  "Name a city in Alabama": [
+    "Birmingham",
+    "Montgomery",
+    "Mobile",
+    "Huntsville",
+    "Tuscaloosa"
+  ],
+  "Name a city in Alaska": [
+    "Anchorage",
+    "Fairbanks",
+    "Juneau"
+  ],
+  "Name a city in Arizona": [
+    "Phoenix",
+    "Tucson",
+    "Mesa",
+    "Scottsdale",
+    "Flagstaff",
+    "Tempe"
+  ],
+  "Name a city in Arkansas": [
+    "Little Rock",
+    "Fayetteville",
+    "Fort Smith"
+  ],
+  "Name a city in California": [
+    "Los Angeles",
+    "San Francisco",
+    "San Diego",
+    "San Jose",
+    "Sacramento",
+    "Oakland",
+    "Fresno",
+    "Long Beach",
+    "Anaheim",
+    "Santa Monica",
+    "Berkeley",
+    "Palo Alto"
+  ],
+  "Name a city in Colorado": [
+    "Denver",
+    "Colorado Springs",
+    "Boulder",
+    "Aurora",
+    "Fort Collins"
+  ],
+  "Name a city in Connecticut": [
+    "Hartford",
+    "New Haven",
+    "Stamford",
+    "Bridgeport"
+  ],
+  "Name a city in Delaware": [
+    "Wilmington",
+    "Dover",
+    "Newark"
+  ],
+  "Name a city in Florida": [
+    "Miami",
+    "Orlando",
+    "Tampa",
+    "Jacksonville",
+    "Tallahassee",
+    "Key West",
+    "Fort Lauderdale"
+  ],
+  "Name a city in Georgia": [
+    "Atlanta",
+    "Savannah",
+    "Augusta",
+    "Athens",
+    "Macon"
+  ],
+  "Name a city in Hawaii": [
+    "Honolulu",
+    "Hilo",
+    "Kailua"
+  ],
+  "Name a city in Idaho": [
+    "Boise",
+    "Idaho Falls",
+    "Pocatello"
+  ],
+  "Name a city in Illinois": [
+    "Chicago",
+    "Springfield",
+    "Naperville",
+    "Peoria",
+    "Rockford"
+  ],
+  "Name a city in Indiana": [
+    "Indianapolis",
+    "Fort Wayne",
+    "Bloomington",
+    "South Bend"
+  ],
+  "Name a city in Iowa": [
+    "Des Moines",
+    "Cedar Rapids",
+    "Iowa City",
+    "Davenport"
+  ],
+  "Name a city in Kansas": [
+    "Wichita",
+    "Kansas City",
+    "Topeka",
+    "Lawrence"
+  ],
+  "Name a city in Kentucky": [
+    "Louisville",
+    "Lexington",
+    "Frankfort",
+    "Bowling Green"
+  ],
+  "Name a city in Louisiana": [
+    "New Orleans",
+    "Baton Rouge",
+    "Shreveport",
+    "Lafayette"
+  ],
+  "Name a city in Maine": [
+    "Portland",
+    "Augusta",
+    "Bangor"
+  ],
+  "Name a city in Maryland": [
+    "Baltimore",
+    "Annapolis",
+    "Frederick",
+    "Rockville"
+  ],
+  "Name a city in Massachusetts": [
+    "Boston",
+    "Cambridge",
+    "Worcester",
+    "Salem",
+    "Springfield"
+  ],
+  "Name a city in Michigan": [
+    "Detroit",
+    "Ann Arbor",
+    "Grand Rapids",
+    "Lansing",
+    "Flint"
+  ],
+  "Name a city in Minnesota": [
+    "Minneapolis",
+    "Saint Paul",
+    "Duluth",
+    "Rochester"
+  ],
+  "Name a city in Mississippi": [
+    "Jackson",
+    "Gulfport",
+    "Oxford"
+  ],
+  "Name a city in Missouri": [
+    "Kansas City",
+    "St. Louis",
+    "Springfield",
+    "Columbia"
+  ],
+  "Name a city in Montana": [
+    "Billings",
+    "Missoula",
+    "Helena",
+    "Bozeman"
+  ],
+  "Name a city in Nebraska": [
+    "Omaha",
+    "Lincoln"
+  ],
+  "Name a city in Nevada": [
+    "Las Vegas",
+    "Reno",
+    "Henderson",
+    "Carson City"
+  ],
+  "Name a city in New Hampshire": [
+    "Manchester",
+    "Concord",
+    "Nashua"
+  ],
+  "Name a city in New Jersey": [
+    "Newark",
+    "Jersey City",
+    "Atlantic City",
+    "Princeton",
+    "Hoboken"
+  ],
+  "Name a city in New Mexico": [
+    "Albuquerque",
+    "Santa Fe",
+    "Las Cruces"
+  ],
+  "Name a city in New York": [
+    "New York",
+    "Buffalo",
+    "Rochester",
+    "Albany",
+    "Syracuse",
+    "Yonkers"
+  ],
+  "Name a city in North Carolina": [
+    "Charlotte",
+    "Raleigh",
+    "Durham",
+    "Asheville",
+    "Greensboro"
+  ],
+  "Name a city in North Dakota": [
+    "Fargo",
+    "Bismarck",
+    "Grand Forks"
+  ],
+  "Name a city in Ohio": [
+    "Columbus",
+    "Cleveland",
+    "Cincinnati",
+    "Toledo",
+    "Akron",
+    "Dayton"
+  ],
+  "Name a city in Oklahoma": [
+    "Oklahoma City",
+    "Tulsa",
+    "Norman"
+  ],
+  "Name a city in Oregon": [
+    "Portland",
+    "Eugene",
+    "Salem",
+    "Bend"
+  ],
+  "Name a city in Pennsylvania": [
+    "Philadelphia",
+    "Pittsburgh",
+    "Harrisburg",
+    "Allentown",
+    "Erie"
+  ],
+  "Name a city in Rhode Island": [
+    "Providence",
+    "Newport",
+    "Warwick"
+  ],
+  "Name a city in South Carolina": [
+    "Charleston",
+    "Columbia",
+    "Myrtle Beach",
+    "Greenville"
+  ],
+  "Name a city in South Dakota": [
+    "Sioux Falls",
+    "Rapid City",
+    "Pierre"
+  ],
+  "Name a city in Tennessee": [
+    "Nashville",
+    "Memphis",
+    "Knoxville",
+    "Chattanooga"
+  ],
+  "Name a city in Texas": [
+    "Houston",
+    "Dallas",
+    "Austin",
+    "San Antonio",
+    "Fort Worth",
+    "El Paso"
+  ],
+  "Name a city in Utah": [
+    "Salt Lake City",
+    "Provo",
+    "Ogden",
+    "Park City"
+  ],
+  "Name a city in Vermont": [
+    "Burlington",
+    "Montpelier"
+  ],
+  "Name a city in Virginia": [
+    "Virginia Beach",
+    "Richmond",
+    "Norfolk",
+    "Arlington",
+    "Alexandria"
+  ],
+  "Name a city in Washington": [
+    "Seattle",
+    "Spokane",
+    "Tacoma",
+    "Olympia",
+    "Bellevue"
+  ],
+  "Name a city in West Virginia": [
+    "Charleston",
+    "Morgantown",
+    "Huntington"
+  ],
+  "Name a city in Wisconsin": [
+    "Milwaukee",
+    "Madison",
+    "Green Bay"
+  ],
+  "Name a city in Wyoming": [
+    "Cheyenne",
+    "Jackson",
+    "Casper"
+  ],
+  "Name a city in France": [
+    "Paris",
+    "Lyon",
+    "Marseille",
+    "Nice",
+    "Toulouse",
+    "Bordeaux",
+    "Lille",
+    "Nantes",
+    "Strasbourg",
+    "Cannes"
+  ],
+  "Name a city in the France": [
+    "Paris",
+    "Lyon",
+    "Marseille",
+    "Nice",
+    "Toulouse",
+    "Bordeaux",
+    "Lille",
+    "Nantes",
+    "Strasbourg",
+    "Cannes"
+  ],
+  "Name a city in Germany": [
+    "Berlin",
+    "Munich",
+    "Hamburg",
+    "Frankfurt",
+    "Cologne",
+    "Stuttgart",
+    "Dresden"
+  ],
+  "Name a city in the Germany": [
+    "Berlin",
+    "Munich",
+    "Hamburg",
+    "Frankfurt",
+    "Cologne",
+    "Stuttgart",
+    "Dresden"
+  ],
+  "Name a city in Italy": [
+    "Rome",
+    "Milan",
+    "Venice",
+    "Florence",
+    "Naples",
+    "Turin",
+    "Bologna"
+  ],
+  "Name a city in the Italy": [
+    "Rome",
+    "Milan",
+    "Venice",
+    "Florence",
+    "Naples",
+    "Turin",
+    "Bologna"
+  ],
+  "Name a city in Spain": [
+    "Madrid",
+    "Barcelona",
+    "Seville",
+    "Valencia",
+    "Bilbao",
+    "Granada"
+  ],
+  "Name a city in the Spain": [
+    "Madrid",
+    "Barcelona",
+    "Seville",
+    "Valencia",
+    "Bilbao",
+    "Granada"
+  ],
+  "Name a city in United Kingdom": [
+    "London",
+    "Manchester",
+    "Edinburgh",
+    "Glasgow",
+    "Liverpool",
+    "Birmingham",
+    "Oxford",
+    "Cambridge"
+  ],
+  "Name a city in the United Kingdom": [
+    "London",
+    "Manchester",
+    "Edinburgh",
+    "Glasgow",
+    "Liverpool",
+    "Birmingham",
+    "Oxford",
+    "Cambridge"
+  ],
+  "Name a city in Japan": [
+    "Tokyo",
+    "Osaka",
+    "Kyoto",
+    "Yokohama",
+    "Sapporo",
+    "Hiroshima",
+    "Nagoya"
+  ],
+  "Name a city in the Japan": [
+    "Tokyo",
+    "Osaka",
+    "Kyoto",
+    "Yokohama",
+    "Sapporo",
+    "Hiroshima",
+    "Nagoya"
+  ],
+  "Name a city in China": [
+    "Beijing",
+    "Shanghai",
+    "Guangzhou",
+    "Shenzhen",
+    "Chengdu",
+    "Hong Kong"
+  ],
+  "Name a city in the China": [
+    "Beijing",
+    "Shanghai",
+    "Guangzhou",
+    "Shenzhen",
+    "Chengdu",
+    "Hong Kong"
+  ],
+  "Name a city in India": [
+    "Mumbai",
+    "Delhi",
+    "Bangalore",
+    "Kolkata",
+    "Chennai",
+    "Hyderabad",
+    "Jaipur"
+  ],
+  "Name a city in the India": [
+    "Mumbai",
+    "Delhi",
+    "Bangalore",
+    "Kolkata",
+    "Chennai",
+    "Hyderabad",
+    "Jaipur"
+  ],
+  "Name a city in Brazil": [
+    "Sao Paulo",
+    "Rio de Janeiro",
+    "Brasilia",
+    "Salvador",
+    "Recife"
+  ],
+  "Name a city in the Brazil": [
+    "Sao Paulo",
+    "Rio de Janeiro",
+    "Brasilia",
+    "Salvador",
+    "Recife"
+  ],
+  "Name a city in Mexico": [
+    "Mexico City",
+    "Guadalajara",
+    "Monterrey",
+    "Cancun",
+    "Tijuana"
+  ],
+  "Name a city in the Mexico": [
+    "Mexico City",
+    "Guadalajara",
+    "Monterrey",
+    "Cancun",
+    "Tijuana"
+  ],
+  "Name a city in Canada": [
+    "Toronto",
+    "Vancouver",
+    "Montreal",
+    "Ottawa",
+    "Calgary",
+    "Quebec"
+  ],
+  "Name a city in the Canada": [
+    "Toronto",
+    "Vancouver",
+    "Montreal",
+    "Ottawa",
+    "Calgary",
+    "Quebec"
+  ],
+  "Name a city in Australia": [
+    "Sydney",
+    "Melbourne",
+    "Brisbane",
+    "Perth",
+    "Adelaide",
+    "Canberra"
+  ],
+  "Name a city in the Australia": [
+    "Sydney",
+    "Melbourne",
+    "Brisbane",
+    "Perth",
+    "Adelaide",
+    "Canberra"
+  ],
+  "Name a city in Russia": [
+    "Moscow",
+    "Saint Petersburg",
+    "Novosibirsk",
+    "Sochi"
+  ],
+  "Name a city in the Russia": [
+    "Moscow",
+    "Saint Petersburg",
+    "Novosibirsk",
+    "Sochi"
+  ],
+  "Name a city in South Korea": [
+    "Seoul",
+    "Busan",
+    "Incheon"
+  ],
+  "Name a city in the South Korea": [
+    "Seoul",
+    "Busan",
+    "Incheon"
+  ],
+  "Name a city in Turkey": [
+    "Istanbul",
+    "Ankara",
+    "Izmir"
+  ],
+  "Name a city in the Turkey": [
+    "Istanbul",
+    "Ankara",
+    "Izmir"
+  ],
+  "Name a city in Egypt": [
+    "Cairo",
+    "Alexandria",
+    "Giza",
+    "Luxor"
+  ],
+  "Name a city in the Egypt": [
+    "Cairo",
+    "Alexandria",
+    "Giza",
+    "Luxor"
+  ],
+  "Name a city in South Africa": [
+    "Johannesburg",
+    "Cape Town",
+    "Durban",
+    "Pretoria"
+  ],
+  "Name a city in the South Africa": [
+    "Johannesburg",
+    "Cape Town",
+    "Durban",
+    "Pretoria"
+  ],
+  "Name a city in Argentina": [
+    "Buenos Aires",
+    "Cordoba",
+    "Mendoza"
+  ],
+  "Name a city in the Argentina": [
+    "Buenos Aires",
+    "Cordoba",
+    "Mendoza"
+  ],
+  "Name a city in Netherlands": [
+    "Amsterdam",
+    "Rotterdam",
+    "The Hague",
+    "Utrecht"
+  ],
+  "Name a city in the Netherlands": [
+    "Amsterdam",
+    "Rotterdam",
+    "The Hague",
+    "Utrecht"
+  ],
+  "Name a city in Sweden": [
+    "Stockholm",
+    "Gothenburg",
+    "Malmo"
+  ],
+  "Name a city in the Sweden": [
+    "Stockholm",
+    "Gothenburg",
+    "Malmo"
+  ],
+  "Name a city in Greece": [
+    "Athens",
+    "Thessaloniki",
+    "Heraklion"
+  ],
+  "Name a city in the Greece": [
+    "Athens",
+    "Thessaloniki",
+    "Heraklion"
+  ],
+  "Name a city in Portugal": [
+    "Lisbon",
+    "Porto",
+    "Faro"
+  ],
+  "Name a city in the Portugal": [
+    "Lisbon",
+    "Porto",
+    "Faro"
+  ],
+  "Name a city in Ireland": [
+    "Dublin",
+    "Cork",
+    "Galway"
+  ],
+  "Name a city in the Ireland": [
+    "Dublin",
+    "Cork",
+    "Galway"
+  ],
+  "Name a city in Switzerland": [
+    "Zurich",
+    "Geneva",
+    "Bern",
+    "Basel"
+  ],
+  "Name a city in the Switzerland": [
+    "Zurich",
+    "Geneva",
+    "Bern",
+    "Basel"
+  ],
+  "Name a city in Austria": [
+    "Vienna",
+    "Salzburg",
+    "Innsbruck"
+  ],
+  "Name a city in the Austria": [
+    "Vienna",
+    "Salzburg",
+    "Innsbruck"
+  ],
+  "Name a city in Poland": [
+    "Warsaw",
+    "Krakow",
+    "Gdansk"
+  ],
+  "Name a city in the Poland": [
+    "Warsaw",
+    "Krakow",
+    "Gdansk"
+  ],
+  "Name a city in Thailand": [
+    "Bangkok",
+    "Chiang Mai",
+    "Phuket"
+  ],
+  "Name a city in the Thailand": [
+    "Bangkok",
+    "Chiang Mai",
+    "Phuket"
+  ],
+  "Name a city in Vietnam": [
+    "Hanoi",
+    "Ho Chi Minh City",
+    "Da Nang"
+  ],
+  "Name a city in the Vietnam": [
+    "Hanoi",
+    "Ho Chi Minh City",
+    "Da Nang"
+  ],
+  "Name a city in Indonesia": [
+    "Jakarta",
+    "Bali",
+    "Surabaya"
+  ],
+  "Name a city in the Indonesia": [
+    "Jakarta",
+    "Bali",
+    "Surabaya"
+  ],
+  "Name a city in Philippines": [
+    "Manila",
+    "Cebu",
+    "Davao"
+  ],
+  "Name a city in the Philippines": [
+    "Manila",
+    "Cebu",
+    "Davao"
+  ],
+  "Name a city in Nigeria": [
+    "Lagos",
+    "Abuja",
+    "Kano"
+  ],
+  "Name a city in the Nigeria": [
+    "Lagos",
+    "Abuja",
+    "Kano"
+  ],
+  "Name a city in Kenya": [
+    "Nairobi",
+    "Mombasa"
+  ],
+  "Name a city in the Kenya": [
+    "Nairobi",
+    "Mombasa"
+  ],
+  "Name a city in Morocco": [
+    "Casablanca",
+    "Marrakech",
+    "Rabat",
+    "Fes"
+  ],
+  "Name a city in the Morocco": [
+    "Casablanca",
+    "Marrakech",
+    "Rabat",
+    "Fes"
+  ],
+  "Name a city in Israel": [
+    "Jerusalem",
+    "Tel Aviv",
+    "Haifa"
+  ],
+  "Name a city in the Israel": [
+    "Jerusalem",
+    "Tel Aviv",
+    "Haifa"
+  ],
+  "Name a city in United Arab Emirates": [
+    "Dubai",
+    "Abu Dhabi",
+    "Sharjah"
+  ],
+  "Name a city in the United Arab Emirates": [
+    "Dubai",
+    "Abu Dhabi",
+    "Sharjah"
+  ],
+  "Name a city in Saudi Arabia": [
+    "Riyadh",
+    "Jeddah",
+    "Mecca",
+    "Medina"
+  ],
+  "Name a city in the Saudi Arabia": [
+    "Riyadh",
+    "Jeddah",
+    "Mecca",
+    "Medina"
+  ],
+  "Name a city in Pakistan": [
+    "Karachi",
+    "Lahore",
+    "Islamabad"
+  ],
+  "Name a city in the Pakistan": [
+    "Karachi",
+    "Lahore",
+    "Islamabad"
+  ],
+  "Name a city in Bangladesh": [
+    "Dhaka",
+    "Chittagong"
+  ],
+  "Name a city in the Bangladesh": [
+    "Dhaka",
+    "Chittagong"
+  ],
+  "Name a city in Colombia": [
+    "Bogota",
+    "Medellin",
+    "Cartagena",
+    "Cali"
+  ],
+  "Name a city in the Colombia": [
+    "Bogota",
+    "Medellin",
+    "Cartagena",
+    "Cali"
+  ],
+  "Name a city in Chile": [
+    "Santiago",
+    "Valparaiso"
+  ],
+  "Name a city in the Chile": [
+    "Santiago",
+    "Valparaiso"
+  ],
+  "Name a city in Peru": [
+    "Lima",
+    "Cusco",
+    "Arequipa"
+  ],
+  "Name a city in the Peru": [
+    "Lima",
+    "Cusco",
+    "Arequipa"
+  ],
+  "Name a city in Cuba": [
+    "Havana",
+    "Santiago de Cuba"
+  ],
+  "Name a city in the Cuba": [
+    "Havana",
+    "Santiago de Cuba"
+  ],
+  "Name a city in Jamaica": [
+    "Kingston",
+    "Montego Bay"
+  ],
+  "Name a city in the Jamaica": [
+    "Kingston",
+    "Montego Bay"
+  ],
+  "Name a city in New Zealand": [
+    "Auckland",
+    "Wellington",
+    "Christchurch",
+    "Queenstown"
+  ],
+  "Name a city in the New Zealand": [
+    "Auckland",
+    "Wellington",
+    "Christchurch",
+    "Queenstown"
+  ],
+  "Name a city in Singapore": [
+    "Singapore"
+  ],
+  "Name a city in the Singapore": [
+    "Singapore"
+  ],
+  "Name a city in Malaysia": [
+    "Kuala Lumpur",
+    "Penang",
+    "Johor Bahru"
+  ],
+  "Name a city in the Malaysia": [
+    "Kuala Lumpur",
+    "Penang",
+    "Johor Bahru"
+  ],
+  "Name a city in Taiwan": [
+    "Taipei",
+    "Kaohsiung",
+    "Taichung"
+  ],
+  "Name a city in the Taiwan": [
+    "Taipei",
+    "Kaohsiung",
+    "Taichung"
+  ],
+  "Name a city in Hong Kong": [
+    "Hong Kong"
+  ],
+  "Name a city in the Hong Kong": [
+    "Hong Kong"
+  ],
+  "Name a city in Norway": [
+    "Oslo",
+    "Bergen",
+    "Trondheim"
+  ],
+  "Name a city in the Norway": [
+    "Oslo",
+    "Bergen",
+    "Trondheim"
+  ],
+  "Name a city in Denmark": [
+    "Copenhagen",
+    "Aarhus"
+  ],
+  "Name a city in the Denmark": [
+    "Copenhagen",
+    "Aarhus"
+  ],
+  "Name a city in Finland": [
+    "Helsinki",
+    "Tampere",
+    "Turku"
+  ],
+  "Name a city in the Finland": [
+    "Helsinki",
+    "Tampere",
+    "Turku"
+  ],
+  "Name a city in Belgium": [
+    "Brussels",
+    "Antwerp",
+    "Bruges",
+    "Ghent"
+  ],
+  "Name a city in the Belgium": [
+    "Brussels",
+    "Antwerp",
+    "Bruges",
+    "Ghent"
+  ],
+  "Name a city in Czechia": [
+    "Prague",
+    "Brno"
+  ],
+  "Name a city in the Czechia": [
+    "Prague",
+    "Brno"
+  ],
+  "Name a city in Hungary": [
+    "Budapest",
+    "Debrecen"
+  ],
+  "Name a city in the Hungary": [
+    "Budapest",
+    "Debrecen"
+  ],
+  "Name a city in Romania": [
+    "Bucharest",
+    "Cluj Napoca"
+  ],
+  "Name a city in the Romania": [
+    "Bucharest",
+    "Cluj Napoca"
+  ],
+  "Name a city in Ukraine": [
+    "Kyiv",
+    "Lviv",
+    "Odesa",
+    "Kharkiv"
+  ],
+  "Name a city in the Ukraine": [
+    "Kyiv",
+    "Lviv",
+    "Odesa",
+    "Kharkiv"
+  ],
+  "Name a city in Croatia": [
+    "Zagreb",
+    "Split",
+    "Dubrovnik"
+  ],
+  "Name a city in the Croatia": [
+    "Zagreb",
+    "Split",
+    "Dubrovnik"
+  ],
+  "Name a city in Iceland": [
+    "Reykjavik"
+  ],
+  "Name a city in the Iceland": [
+    "Reykjavik"
+  ]
+}

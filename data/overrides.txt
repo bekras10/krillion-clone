@@ -1,0 +1,726 @@
+// Curated heads. Frequency still ranks the rest of each list.
+// plankton = the answers people blurt out. clever = the famous fake-obscure pick.
+// gem = a gettable deep answer, not simply the rarest name.
+
+# Name a US state
+plankton California, Texas, New York, Florida
+clever Alaska, Hawaii
+gem Delaware
+
+# Name a country in Africa
+plankton Egypt, South Africa, Nigeria, Kenya
+clever Madagascar
+gem Sao Tome and Principe
+
+# Name a country in South America
+plankton Brazil, Argentina
+clever Chile
+gem Suriname
+
+# Name a country in Asia
+plankton China, Japan, India
+clever Mongolia
+gem Timor-Leste
+
+# Name a country in Europe
+plankton France, Germany, Italy, Spain
+clever Vatican City
+gem San Marino
+
+# Name a planet or dwarf planet in our solar system
+plankton Earth, Mars, Jupiter
+clever Pluto
+gem Haumea
+
+# Name a chemical element
+plankton Oxygen, Hydrogen, Gold, Carbon
+clever Uranium, Mercury
+gem Yttrium
+
+# Name a Shakespeare play
+plankton Romeo and Juliet, Hamlet, Macbeth
+clever The Tempest
+gem Cymbeline
+
+# Name an NBA team
+plankton Los Angeles Lakers, Chicago Bulls, Golden State Warriors, Boston Celtics
+clever Toronto Raptors
+gem Indiana Pacers
+
+# Name an NFL team
+plankton Dallas Cowboys, New England Patriots, Kansas City Chiefs
+clever Green Bay Packers
+gem Jacksonville Jaguars
+
+# Name a sign of the western zodiac
+plankton Leo, Scorpio, Gemini
+clever Pisces
+gem Sagittarius
+
+# Name an animal of the Chinese zodiac
+plankton Dragon, Rat
+clever Tiger
+gem Ox
+
+# Name a god or goddess from Greek mythology
+plankton Zeus, Poseidon, Hades, Athena
+clever Dionysus
+gem Hephaestus
+
+# Name a Pixar feature film
+plankton Toy Story, Finding Nemo, Cars
+clever Ratatouille
+gem A Bug's Life
+
+# Name one of the original 151 Pokemon
+plankton Pikachu, Charizard, Bulbasaur, Squirtle
+clever Mew, Magikarp
+gem Farfetch'd
+
+# Name a studio album by The Beatles
+plankton Abbey Road, Sgt. Pepper's Lonely Hearts Club Band
+clever The White Album
+gem Beatles for Sale
+
+# Name an instrument found in an orchestra
+plankton Violin, Piano, Flute, Trumpet
+clever Triangle
+gem Euphonium
+
+# Name a dog breed
+plankton Labrador, Golden Retriever, Poodle, German Shepherd
+clever Chihuahua, Pug
+gem Shiba Inu
+
+# Name a type of cheese
+plankton Cheddar, Mozzarella, Parmesan, Swiss
+clever Brie
+gem Gorgonzola
+
+# Name a pasta shape
+plankton Spaghetti, Penne, Macaroni
+clever Farfalle
+gem Linguine
+
+# Name a fruit
+plankton Apple, Banana, Orange, Strawberry
+clever Dragon Fruit, Kiwi
+gem Durian
+
+# Name a vegetable
+plankton Carrot, Broccoli, Potato, Lettuce
+clever Brussels Sprouts, Kale
+gem Rutabaga
+
+# Name an herb or spice
+plankton Basil, Cinnamon, Pepper, Ginger
+clever Saffron
+gem Garam Masala
+
+# Name a cocktail
+plankton Margarita, Martini, Mojito, Old Fashioned
+clever Espresso Martini
+gem Gimlet
+
+# Name a card game
+plankton Poker, Uno, Solitaire, Blackjack
+clever Magic: The Gathering
+gem Piquet
+
+# Name a board game
+plankton Monopoly, Chess, Scrabble, Clue
+clever Catan
+gem Boggle
+
+# Name a sport in the Summer Olympics
+plankton Soccer, Basketball, Swimming, Gymnastics
+clever Breaking
+gem Keirin
+
+# Name a style of dance
+plankton Ballet, Hip Hop, Salsa, Tango
+clever Breakdancing
+gem Quickstep
+
+# Name a programming language
+plankton Python, JavaScript, Java, C++
+clever HTML
+gem Brainfuck
+
+# Name a US president
+plankton George Washington, Abraham Lincoln, Barack Obama, Donald Trump
+clever John F. Kennedy
+gem Millard Fillmore
+
+# Name a wonder of the ancient world
+plankton Great Pyramid of Giza, Hanging Gardens of Babylon
+gem Mausoleum at Halicarnassus
+
+# Name a bone in the human body
+plankton Skull, Rib, Femur, Spine
+clever Funny Bone
+gem Hyoid
+
+# Name an organ in the human body
+plankton Heart, Brain, Liver, Lungs
+gem Duodenum
+
+# Name a kind of shark
+plankton Great White, Hammerhead, Tiger Shark, Whale Shark
+clever Megalodon
+gem Goblin Shark
+
+# Name a dinosaur
+plankton Tyrannosaurus Rex, Triceratops, Velociraptor, Stegosaurus
+gem Brontosaurus
+
+# Name a wild cat species
+plankton Lion, Tiger, Leopard, Cheetah
+clever Snow Leopard
+gem Pallas's Cat
+
+# Name a type of tree
+plankton Oak, Pine, Maple, Palm
+clever Bonsai
+gem Ginkgo
+
+# Name a flower
+plankton Rose, Sunflower, Tulip, Daisy
+clever Venus Flytrap
+gem Lupine
+
+# Name a type of bread
+plankton White, Baguette, Sourdough, Bagel
+clever Banana Bread
+gem Injera
+
+# Name a Canadian province or territory
+plankton Ontario, Quebec, British Columbia
+clever Prince Edward Island
+gem Nunavut
+
+# Name a currency used today
+plankton US Dollar, Euro, Yen, Pound
+clever Bitcoin
+gem Ringgit
+
+# Name a James Bond film
+plankton Goldfinger, Skyfall, Casino Royale
+clever Never Say Never Again
+gem Thunderball
+
+# Name a Marvel Cinematic Universe film
+plankton Iron Man, The Avengers, Black Panther, Spider-Man: No Way Home
+gem Eternals
+
+# Name a geometric shape
+plankton Circle, Square, Triangle, Rectangle
+clever Heart, Star
+gem Rhombus
+
+# Name a punctuation mark
+plankton Period, Comma, Question Mark, Exclamation Point
+clever Ampersand
+gem Interrobang
+
+# Name a unit of length or distance
+plankton Meter, Mile, Foot, Inch
+clever Light Year
+gem Furlong
+
+# Name a type of cloud
+plankton Cumulus, Fog, Cirrus
+clever Mushroom Cloud
+gem Mammatus
+
+# Name a gemstone
+plankton Diamond, Ruby, Emerald, Sapphire
+clever Pearl
+gem Tanzanite
+
+# Name a letter of the Greek alphabet
+plankton Alpha, Beta, Omega, Pi
+clever Psi
+gem Omicron
+
+# Name a word in the NATO phonetic alphabet
+plankton Alpha, Bravo, Charlie
+clever X-ray
+gem Foxtrot
+
+# Name a martial art
+plankton Karate, Judo, Taekwondo, Boxing
+clever Tai Chi
+gem Capoeira
+
+# Name a Roman emperor
+plankton Augustus, Nero, Caligula
+gem Honorius
+
+# Name a type of hat
+plankton Baseball Cap, Beanie, Cowboy Hat, Top Hat
+clever Fedora
+gem Fez
+
+# Name a type of footwear
+plankton Sneakers, Boots, Sandals, High Heels
+clever Crocs
+gem Geta
+
+# Name a moon in our solar system
+plankton Moon, Titan, Europa
+clever Io
+gem Charon
+
+# Name a constellation
+plankton Orion, Big Dipper, Leo
+clever Cassiopeia
+gem Lyra
+
+# Name a UN member country
+plankton United States, China, France, Japan
+gem Tuvalu
+
+# Name a capital of a UN member country
+plankton Paris, London, Tokyo, Washington D.C.
+gem Apia
+
+# Name a capital city in Africa
+plankton Cairo, Nairobi, Pretoria
+gem Gaborone
+
+# Name a capital city in Asia
+plankton Tokyo, Beijing, New Delhi, Seoul
+gem Thimphu
+
+# Name a capital city in Europe
+plankton Paris, London, Rome, Berlin
+gem Andorra la Vella
+
+# Name a capital city in Oceania
+plankton Canberra, Wellington
+gem Funafuti
+
+# Name a country in the Americas
+plankton United States, Canada, Mexico, Brazil
+gem Suriname
+
+# Name a capital city in the Americas
+plankton Washington D.C., Ottawa, Mexico City
+gem Roseau
+
+# Name a country in Caribbean
+plankton Cuba, Jamaica, Haiti
+gem Dominica
+
+# Name a capital city in Caribbean
+plankton Havana, Kingston
+gem Roseau
+
+# Name a country in Eastern Africa
+plankton Kenya, Ethiopia, Tanzania
+gem Comoros
+
+# Name a capital city in Eastern Africa
+plankton Nairobi, Addis Ababa
+gem Moroni
+
+# Name a country in Middle Africa
+plankton DR Congo, Cameroon, Angola
+gem Gabon
+
+# Name a capital city in Middle Africa
+plankton Kinshasa, Luanda
+gem Bangui
+
+# Name a country in Northern Europe
+plankton United Kingdom, Ireland, Sweden, Norway
+clever Iceland
+gem Estonia
+
+# Name a capital city in Northern Europe
+plankton London, Dublin, Stockholm
+gem Tallinn
+
+# Name a capital city in South America
+plankton Buenos Aires, Lima, Brasília
+gem Paramaribo
+
+# Name a country in South-Eastern Asia
+plankton Thailand, Vietnam, Indonesia, Philippines
+gem Timor-Leste
+
+# Name a capital city in South-Eastern Asia
+plankton Bangkok, Jakarta, Manila
+gem Vientiane
+
+# Name a country in Southeast Europe
+plankton Romania, Croatia, Serbia
+gem Montenegro
+
+# Name a capital city in Southeast Europe
+plankton Bucharest, Belgrade, Zagreb
+gem Podgorica
+
+# Name a country in Southern Asia
+plankton India, Pakistan, Bangladesh
+gem Maldives
+
+# Name a capital city in Southern Asia
+plankton New Delhi, Islamabad
+gem Thimphu
+
+# Name a country in Southern Europe
+plankton Italy, Spain, Greece
+gem Andorra
+
+# Name a capital city in Southern Europe
+plankton Rome, Madrid, Athens
+gem Andorra la Vella
+
+# Name a country in Western Africa
+plankton Nigeria, Ghana, Senegal
+gem Togo
+
+# Name a capital city in Western Africa
+plankton Abuja, Accra, Dakar
+gem Banjul
+
+# Name a country in Western Asia
+plankton Israel, Saudi Arabia, Türkiye, Iraq
+gem Oman
+
+# Name a capital city in Western Asia
+plankton Jerusalem, Riyadh, Baghdad
+gem Manama
+
+# Name a country in Western Europe
+plankton France, Germany, Netherlands
+gem Liechtenstein
+
+# Name a capital city in Western Europe
+plankton Paris, Berlin, Amsterdam
+gem Bern
+
+# Name a landlocked country
+plankton Switzerland, Austria, Hungary
+gem Liechtenstein
+
+# Name a country with no land border
+plankton Japan, Australia, Iceland, Cuba
+gem Tuvalu
+
+# Name a country that borders Afghanistan
+plankton Pakistan, Iran, China
+gem Turkmenistan
+
+# Name a country that borders Austria
+plankton Germany, Italy, Switzerland
+gem Liechtenstein
+
+# Name a country that borders Burkina Faso
+plankton Ghana, Mali, Niger
+gem Togo
+
+# Name a country that borders Brazil
+plankton Argentina, Peru, Colombia
+gem Suriname
+
+# Name a country that borders Central African Republic
+plankton Chad, Cameroon, Sudan
+gem Congo
+
+# Name a country that borders China
+plankton India, Russia, North Korea
+gem Bhutan
+
+# Name a country that borders Cameroon
+plankton Nigeria, Chad
+gem Equatorial Guinea
+
+# Name a country that borders DR Congo
+plankton Uganda, Tanzania, Angola
+gem Burundi
+
+# Name a country that borders Germany
+plankton France, Poland, Netherlands
+gem Luxembourg
+
+# Name a country that borders Algeria
+plankton Morocco, Tunisia, Libya
+gem Mauritania
+
+# Name a country that borders Ethiopia
+plankton Kenya, Sudan, Somalia
+gem Djibouti
+
+# Name a country that borders France
+plankton Germany, Spain, Italy
+gem Andorra
+
+# Name a country that borders Guinea
+plankton Mali, Senegal, Liberia
+gem Guinea-Bissau
+
+# Name a country that borders Hungary
+plankton Austria, Romania, Ukraine
+gem Slovenia
+
+# Name a country that borders India
+plankton China, Pakistan, Bangladesh
+gem Bhutan
+
+# Name a country that borders Iran
+plankton Iraq, Pakistan, Afghanistan
+gem Armenia
+
+# Name a country that borders Iraq
+plankton Iran, Syria, Saudi Arabia
+gem Kuwait
+
+# Name a country that borders Italy
+plankton France, Switzerland, Austria
+gem San Marino
+
+# Name a country that borders Libya
+plankton Egypt, Algeria, Tunisia
+gem Chad
+
+# Name a country that borders Mali
+plankton Algeria, Senegal, Niger
+gem Mauritania
+
+# Name a country that borders Mozambique
+plankton South Africa, Tanzania, Zimbabwe
+gem Eswatini
+
+# Name a country that borders Niger
+plankton Nigeria, Algeria, Libya
+gem Benin
+
+# Name a country that borders Poland
+plankton Germany, Ukraine, Russia
+gem Lithuania
+
+# Name a country that borders Russia
+plankton China, Ukraine, Finland
+gem North Korea
+
+# Name a country that borders Saudi Arabia
+plankton Iraq, Yemen, Jordan
+gem Qatar
+
+# Name a country that borders Sudan
+plankton Egypt, Ethiopia, Chad
+gem Eritrea
+
+# Name a country that borders Serbia
+plankton Hungary, Romania, Croatia
+gem Montenegro
+
+# Name a country that borders South Sudan
+plankton Sudan, Ethiopia, Kenya
+gem DR Congo
+
+# Name a country that borders Chad
+plankton Nigeria, Sudan, Libya
+gem Cameroon
+
+# Name a country that borders Türkiye
+plankton Greece, Syria, Iraq
+gem Armenia
+
+# Name a country that borders Tanzania
+plankton Kenya, Uganda, Mozambique
+gem Burundi
+
+# Name a country that borders Ukraine
+plankton Russia, Poland, Romania
+gem Moldova
+
+# Name a country that borders South Africa
+plankton Zimbabwe, Mozambique, Namibia
+gem Lesotho
+
+# Name a country that borders Zambia
+plankton Zimbabwe, Tanzania, DR Congo
+gem Malawi
+
+# Name a currency of a UN member country
+plankton United States dollar, Euro, Japanese yen, British pound
+gem Swiss franc
+
+# Name an official language of a UN member country
+plankton English, Spanish, French, Chinese
+clever Latin
+gem Swahili
+
+# Name a noodle dish
+plankton Spaghetti, Ramen, Pho, Pad Thai
+clever Mac and Cheese
+gem Laksa
+
+# Name a variety of wine
+plankton Chardonnay, Merlot, Pinot Noir, Cabernet Sauvignon
+clever Champagne
+gem Gamay
+
+# Name a coffee drink
+plankton Latte, Cappuccino, Espresso, Americano
+clever Cold Brew
+gem Cortado
+
+# Name a type of tea
+plankton Green Tea, Black Tea, Chai, Earl Grey
+clever Matcha
+gem Oolong
+
+# Name a sauce or condiment
+plankton Ketchup, Mustard, Mayonnaise, Soy Sauce
+clever Sriracha
+gem Harissa
+
+# Name a breakfast food
+plankton Eggs, Pancakes, Bacon, Cereal
+clever Avocado Toast
+gem Shakshuka
+
+# Name a dessert
+plankton Ice Cream, Cake, Cookie, Brownie
+clever Tiramisu
+gem Baklava
+
+# Name a sandwich
+plankton Hamburger, Grilled Cheese, BLT, Club Sandwich
+clever Banh Mi
+gem Muffuletta
+
+# Name a soup
+plankton Chicken Noodle Soup, Tomato Soup, Chicken Soup
+clever Pho
+gem Gazpacho
+
+# Name a Major League Baseball team
+plankton New York Yankees, Los Angeles Dodgers, Boston Red Sox, Chicago Cubs
+gem Houston Astros
+
+# Name an NHL team
+plankton Toronto Maple Leafs, Montreal Canadiens, Boston Bruins, New York Rangers
+gem Seattle Kraken
+
+# Name a Premier League club
+plankton Manchester United, Liverpool, Arsenal, Chelsea
+clever Tottenham Hotspur
+gem Brentford
+
+# Name a sport
+plankton Soccer, Basketball, Baseball, Tennis
+clever Cricket
+gem Curling
+
+# Name a chess piece
+plankton King, Queen, Pawn
+gem Knight
+
+# Name a month
+plankton January, December, July
+gem February
+
+# Name a day of the week
+plankton Monday, Friday, Saturday
+gem Wednesday
+
+# Name a primary or secondary color
+plankton Red, Blue, Green, Yellow
+clever Pink
+gem Magenta
+
+# Name a musical instrument
+plankton Guitar, Piano, Drums, Violin
+clever Ukulele
+gem Theremin
+
+# Name a music genre
+plankton Rock, Pop, Hip Hop, Jazz
+clever K-Pop
+gem Shoegaze
+
+# Name a film genre
+plankton Comedy, Horror, Action, Drama
+clever Documentary
+gem Mockumentary
+
+# Name a Disney animated film
+plankton The Lion King, Frozen, Aladdin, Cinderella
+clever Encanto
+gem The Black Cauldron
+
+# Name a Studio Ghibli film
+plankton Spirited Away, My Neighbor Totoro, Princess Mononoke
+gem Porco Rosso
+
+# Name a Harry Potter book
+plankton Harry Potter and the Sorcerer's Stone, Harry Potter and the Chamber of Secrets
+gem Harry Potter and the Prisoner of Azkaban
+
+# Name a superhero
+plankton Superman, Batman, Spider-Man, Wonder Woman
+clever Deadpool
+gem Hellboy
+
+# Name a Greek mythological creature
+plankton Medusa, Minotaur, Cyclops, Pegasus
+clever Kraken
+gem Manticore
+
+# Name a Norse god or figure
+plankton Thor, Odin, Loki
+clever Fenrir
+gem Baldur
+
+# Name an Egyptian god or goddess
+plankton Ra, Anubis, Osiris, Isis
+gem Bastet
+
+# Name a bone in the human arm or hand
+plankton Humerus, Radius, Ulna
+gem Scaphoid
+
+# Name an ocean or sea
+plankton Pacific Ocean, Atlantic Ocean, Indian Ocean
+clever Dead Sea
+gem Sargasso Sea
+
+# Name a mountain or mountain range
+plankton Everest, Alps, Rockies, Kilimanjaro
+clever Fuji
+gem Matterhorn
+
+# Name a river
+plankton Nile, Amazon, Mississippi
+clever Thames
+gem Zambezi
+
+# Name a desert
+plankton Sahara, Gobi, Mojave
+gem Atacama
+
+# Name a social media platform
+plankton Facebook, Instagram, TikTok, YouTube
+clever X
+gem Mastodon
+
+# Name a car brand
+plankton Toyota, Ford, Honda, Tesla
+clever Ferrari
+gem Rivian
+
+# Name a clothing brand
+plankton Nike, Adidas, Gucci, Levi's
+clever Supreme
+gem Uniqlo
+
+# Name a video game
+plankton Minecraft, Fortnite, Super Mario Bros, Zelda
+clever Tetris
+gem Balatro

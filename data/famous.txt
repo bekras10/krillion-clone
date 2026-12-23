@@ -1,0 +1,366 @@
+# Famous answers boosted during rarity scoring.
+Snickers
+Kit Kat
+M&M
+Coca-Cola
+Pepsi
+Sprite
+Cheerios
+Frosted Flakes
+Lucky Charms
+Vanilla
+Chocolate
+Strawberry
+McDonald's
+Burger King
+Wendy's
+Tacos
+Burrito
+Quesadilla
+Pizza
+Pasta
+Lasagna
+Sushi
+Ramen
+Tempura
+Butter Chicken
+Chicken Tikka Masala
+Biryani
+Kung Pao Chicken
+Sweet and Sour Pork
+Fried Rice
+Pad Thai
+Tom Yum
+Green Curry
+Croissant
+Baguette
+Coq au Vin
+Potato Chips
+Pretzels
+Popcorn
+Chocolate Chip
+Oreo
+Sugar Cookie
+Apple Pie
+Pumpkin Pie
+Cherry Pie
+Almond
+Walnut
+Pecan
+Black Bean
+Kidney Bean
+Pinto Bean
+Button Mushroom
+Portobello
+Shiitake
+Caesar Salad
+Garden Salad
+Cobb Salad
+Ant
+Bee
+Butterfly
+Snake
+Lizard
+Turtle
+Cow
+Pig
+Chicken
+Whale
+Dolphin
+Shark
+Grizzly
+Polar Bear
+Black Bear
+Blue Whale
+Humpback Whale
+Sperm Whale
+Emperor Penguin
+King Penguin
+Adelie Penguin
+Cobra
+Python
+Rattlesnake
+Monarch
+Swallowtail
+Painted Lady
+Socrates
+Plato
+Aristotle
+Thomas Edison
+Nikola Tesla
+Alexander Graham Bell
+Mozart
+Beethoven
+Bach
+Leonardo da Vinci
+Michelangelo
+Raphael
+Christopher Columbus
+Marco Polo
+Vasco da Gama
+Heracles
+Achilles
+Odysseus
+Luke Skywalker
+Darth Vader
+Princess Leia
+Mario
+Luigi
+Peach
+Mickey Mouse
+Minnie Mouse
+Donald Duck
+George Washington
+John Adams
+Thomas Jefferson
+Martin Luther King Jr
+Rosa Parks
+Malcolm X
+Isaac Newton
+Albert Einstein
+Galileo
+Pythagoras
+Euclid
+Archimedes
+Greenland
+Madagascar
+Borneo
+Lake Superior
+Lake Michigan
+Lake Huron
+Vesuvius
+Etna
+Krakatoa
+Niagara Falls
+Victoria Falls
+Angel Falls
+Yellowstone
+Yosemite
+Grand Canyon
+Christmas
+Halloween
+Thanksgiving
+Christianity
+Islam
+Hinduism
+English
+Spanish
+Mandarin
+Cinderella
+Snow White
+Sleeping Beauty
+Knife
+Fork
+Spoon
+Chair
+Table
+Sofa
+Pencil
+Pen
+Eraser
+Hammer
+Screwdriver
+Wrench
+Car
+Truck
+Bus
+Lego
+Barbie
+Hot Wheels
+Serena Williams
+Roger Federer
+Rafael Nadal
+Lionel Messi
+Cristiano Ronaldo
+Pele
+Michael Jordan
+LeBron James
+Kobe Bryant
+Lewis Hamilton
+Michael Schumacher
+Ayrton Senna
+Hey Jude
+Let It Be
+Yesterday
+Let It Go
+A Whole New World
+Under the Sea
+Wings
+The Broadway Melody
+All Quiet on the Western Front
+Woody
+Buzz Lightyear
+Jessie
+Link
+Pikachu
+Naruto
+One Piece
+Dragon Ball
+World War I
+World War II
+American Civil War
+Roman Empire
+Ottoman Empire
+British Empire
+Egypt
+Mesopotamia
+Sumer
+Declaration of Independence
+Constitution
+Bill of Rights
+John Williams
+Hans Zimmer
+Ennio Morricone
+Taylor Swift
+Beyonce
+Madonna
+Harry Potter
+Hermione Granger
+Ron Weasley
+Frodo
+Samwise Gamgee
+Gandalf
+Homer Simpson
+Marge Simpson
+Bart Simpson
+Creeper
+Zombie
+Skeleton
+Sicilian Defense
+French Defense
+Caro Kann
+Downward Dog
+Upward Dog
+Child's Pose
+Alpine Skiing
+Biathlon
+Bobsleigh
+Neapolitan
+New York Style
+Chicago Deep Dish
+Light Roast
+Medium Roast
+Dark Roast
+Bordeaux
+Burgundy
+Champagne
+Harvard
+Yale
+Princeton
+Klaus Teuber
+Reiner Knizia
+Uwe Rosenberg
+Bowline
+Square Knot
+Reef Knot
+Cotton
+Silk
+Wool
+Gold
+Silver
+Iron
+Diamond
+Ruby
+Sapphire
+Rain
+Snow
+Hail
+Meter
+Kilometer
+Centimeter
+Vitamin A
+Vitamin B1
+Vitamin B2
+Orion
+Sirius
+Betelgeuse
+Water
+Salt
+Sugar
+Algorithm
+Variable
+Function
+Google
+YouTube
+Facebook
+Mustang
+Camaro
+Corvette
+Charizard
+Batman
+Superman
+Spider-Man
+SpongeBob
+New York
+Los Angeles
+Chicago
+London
+Paris
+Tokyo
+Rome
+Berlin
+Starbucks
+Nike
+Apple
+Oxford
+Cambridge
+MIT
+Stanford
+Michael Jackson
+Prince
+Whitney Houston
+George Clooney
+Brad Pitt
+Angelina Jolie
+Oprah Winfrey
+Tom Cruise
+Tom Hanks
+Leonardo DiCaprio
+Jennifer Lawrence
+Scarlett Johansson
+Denzel Washington
+Meryl Streep
+Morgan Freeman
+Robert Downey Jr.
+Chris Hemsworth
+Emma Watson
+Daniel Radcliffe
+Hugh Grant
+Emma Thompson
+Patrick Stewart
+Ian McKellen
+Keira Knightley
+Benedict Cumberbatch
+Julie Andrews
+Maggie Smith
+Sean Connery
+Adele
+Ed Sheeran
+Rihanna
+Drake
+Kanye West
+Jay Z
+Lady Gaga
+Bruno Mars
+Justin Bieber
+Eminem
+Katy Perry
+Shakira
+Elton John
+Paul McCartney
+Barack Obama
+Donald Trump
+Tom Brady
+Usain Bolt
+Simone Biles
+Marie Curie
+Charles Darwin
+Stephen Hawking
+William Shakespeare
+Jane Austen
+Charles Dickens
+Mark Twain
+J.K. Rowling
+Handel
+Chopin
+Tchaikovsky
