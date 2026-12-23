@@ -2,7 +2,7 @@
 
 A local trivia dive: seven prompts, 25 seconds each, rarer answers score more.
 
-## Play
+## Play (open Terminal on your computer and type in the following commands)
 
 ```bash
 git clone https://github.com/bekras10/krillion-clone.git
